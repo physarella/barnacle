@@ -18,7 +18,8 @@ defmodule Barnacle.MixProject do
       source_url: "https://github.com/physarella/barnacle",
       docs: [
         main: "readme",
-        extras: ["README.md"]
+        source_ref: "v#{@version}",
+        extras: ["README.md", "LICENSE"]
       ],
       package: [
         name: :zig_barnacle,

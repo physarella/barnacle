@@ -113,11 +113,11 @@ mix test
 
 ## Examples
 
-[`examples/`](examples) holds the current library showcase (`zig build examples`) and `mix.exs` (compiled only in `:test`):
+[`examples/`](https://github.com/physarella/barnacle/tree/main/examples) holds the current library showcase (`zig build examples`) and `mix.exs` (compiled only in `:test`):
 
-- [`examples/showcase_core.zig`](examples/showcase_core.zig): Zig logic and unit tests
-- [`examples/showcase_nif.zig`](examples/showcase_nif.zig): NIF entrypoints using `cement` (binaries, error helpers, `cement.allocator`, `ResourceType`, and `cement.make`)
-- [`examples/showcase.ex`](examples/showcase.ex) and [`test/showcase_test.exs`](test/showcase_test.exs): Elixir loader and ExUnit tests
+- [`examples/showcase_core.zig`](https://github.com/physarella/barnacle/blob/main/examples/showcase_core.zig): Zig logic and unit tests
+- [`examples/showcase_nif.zig`](https://github.com/physarella/barnacle/blob/main/examples/showcase_nif.zig): NIF entrypoints using `cement` (binaries, error helpers, `cement.allocator`, `ResourceType`, and `cement.make`)
+- [`examples/showcase.ex`](https://github.com/physarella/barnacle/blob/main/examples/showcase.ex) and [`test/showcase_test.exs`](https://github.com/physarella/barnacle/blob/main/test/showcase_test.exs): Elixir loader and ExUnit tests
 
 ## Configuration
 
@@ -141,7 +141,7 @@ Barnacle checks for `zig` in this order: `:zig` in `mix.exs`, `ZIG_EXECUTABLE_PA
 
 If no `zig` binary is found, it asks before downloading the official standalone release (verified against the upstream SHA-256) into `.barnacle/` inside your project. add `.barnacle/` to `.gitignore` if you use it.
 
-If you use Nix, we have a template [`flake.nix`](flake.nix) fully set up just copy and or paste in root of project and run `nix develop` to get Elixir, Zig, and ZLS in one dev shell.
+If you use Nix, we have a template [`flake.nix`](https://github.com/physarella/barnacle/blob/main/flake.nix) fully set up just copy and or paste in root of project and run `nix develop` to get Elixir, Zig, and ZLS in one dev shell.
 
 ## Platform and OTP support
 
