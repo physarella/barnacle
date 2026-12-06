@@ -4,6 +4,7 @@
 /doc/
 erl_crash.dump
 *.ez
+mix.lock
 
 # Zig
 /.zig-cache/
@@ -16,6 +17,7 @@ zig-pkg/
 # Nix
 /result
 /result-*
+flake.lock
 
 # OS / Editor
 .DS_Store
