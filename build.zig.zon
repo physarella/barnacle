@@ -1,0 +1,11 @@
+.{
+    .name = .barnacle,
+    .version = "0.1.0",
+    .fingerprint = 0x875e0e7b66cab355,
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+        "LICENSE",
+    },
+}

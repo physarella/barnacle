@@ -1,0 +1,23 @@
+# Elixir / Mix
+/_build/
+/deps/
+/doc/
+erl_crash.dump
+*.ez
+
+# Zig
+/.zig-cache/
+/zig-out/
+zig-pkg/
+
+# Project-local standalone Zig (if downloaded)
+/.barnacle/
+
+# Nix
+/result
+/result-*
+
+# OS / Editor
+.DS_Store
+*.swp
+*~
